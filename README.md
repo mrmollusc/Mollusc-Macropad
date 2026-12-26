@@ -49,11 +49,15 @@ All components are from AliExpress unless explicity stated
 
 ## BOM
 
-### Funded, Tier 4, 100 scraps, max $50
+### Grant Covered
 
-TBC
+See BOM.CSV
 
 ### Paid out of pocket
+
+JLCPCB and PCBA are paid out of pocket, as well as acrylics and 3d printing.
+
+
 
 
 
