@@ -16,37 +16,41 @@ Schematic is slightly outdated, missing 1 bulk capacitor for the LEDs that is no
 
 ## Components
 
-All components are from AliExpress unless explicity stated
+All components are from AliExpress unless explicity stated | Price (USD)
 
-**Chip:** XIAO Seeed Studio ESP32 S Plus | $13.65
+**Chip:** XIAO Seeed Studio ESP32 S Plus | $8.97
 
-**Mechanical Keys:** KTT Kang White V3 (10pcs) | $8.19
+**Mechanical Keys:** KTT Kang White V3 (10pcs) | $5.12
 
-**Magnetic Keys:** Kali White Horse (10pcs) | $14.85
+**Magnetic Keys:** Kali White Horse (10pcs) | $9.31
 
-**Rotary Encoder:** EC11 + Knob | $2.94
+**Rotary Encoder:** EC11 + Knob | $1.87
 
-**Keycaps:** PC Transparent (13pcs) | $3.38
+**Keycaps:** PC Transparent (13pcs) | $2.12
 
-**LCD Screen:** 0.85" THT LCD 128x128 | $5.19
+**LCD Screen:** 0.85" THT LCD 128x128 | $3.21
 
-**Hall Sensors:** 49E Hall Effect Sensor (10pcs) | $3.52
+**Hall Sensors:** 49E Hall Effect Sensor (10pcs) | $2.19
 
-**Data Cable:** Ugreen USB A-C 50cm | $1.49
+**Data Cable:** Ugreen USB A-C 50cm | $3.39
 
-**PCB:** JLCPCB PCBA Assembly Service (Include resistors, capacitors, SK6812 MINI-E LEDs)
+**LEDs:** SK6812 MINI E (100pcs) | $4.29
 
-**Acrylic:** Transparent Sheets | TBC
+**PCB:** JLCPCB PCB | $2.50
 
-**Casing:** 3D Printed Material | Free from friends
+**Acrylic:** Transparent Sheets (From Hardware Store) | TBC
+
+**Casing:** 3D Printed Material (From Friends) | TBC
+
+**Capacitors and Resistors:** 0805 100nF, 22uF, 330ohms (From Friends) | TBC   
 
 ## Hardware
 
-28/12 - TBC
+29/12 - TBC
 
 ## Firmware
 
-28/12 - Arduino, TBC
+29/12 - Arduino, TBC
 
 ## BOM
 
@@ -56,28 +60,33 @@ All components are from AliExpress unless explicity stated
 
 | Item | Qty | Supplier | Unit Price (USD) | Total Cost (USD) |
 | :--- | :---: | :--- | :---: | :---: |
-| [XIAO Seeed Studio ESP32 S Plus](https://www.aliexpress.com/item/1005008329745247.html) | 1 | AliExpress | $8.89 | $8.89 |
-| [KTT Kang White V3 Mechanical Keys (10pcs)](https://www.aliexpress.com/item/1005006355385384.html) | 1 | AliExpress | $0.53 | $5.33 |
-| [Kali White Horse Magnetic Keys (10pcs)](https://www.aliexpress.com/item/1005012449051130.html) | 1 | AliExpress | $0.97 | $9.67 |
-| [EC11 Rotary Encoder + Knob](https://www.aliexpress.com/item/1005007540128131.html) | 1 | AliExpress | $1.91 | $1.91 |
-| [iTLY Transparent Keycaps (13pcs)](https://www.aliexpress.com/item/1005013193156436.html) | 1 | AliExpress | $0.17 | $2.20 |
-| [0.85 inch THT LCD 128x128 Screen](https://www.aliexpress.com/item/1005006865506658.html) | 1 | AliExpress | $3.38 | $3.38 |
-| [49E Hall Effect Sensor (10pcs)](https://www.aliexpress.com/item/1005007548055619.html) | 1 | AliExpress | $0.23 | $2.29 |
-| [Ugreen USB A-C Cable 50cm](https://www.aliexpress.com/item/1005006167565080.html) | 1 | AliExpress | $0.97 | $0.97 |
+| [XIAO Seeed Studio ESP32 S Plus](https://www.aliexpress.com/item/1005011863111713.html) | 1 | AliExpress | $8.97 | $8.97 |
+| [KTT Kang White V3 Mechanical Keys (10pcs)](https://www.aliexpress.com/item/1005006355385384.html) | 1 | AliExpress | $0.51 | $5.12 |
+| [Kali White Horse Magnetic Keys (10pcs)](https://www.aliexpress.com/item/1005012449051130.html) | 1 | AliExpress | $0.93 | $9.31 |
+| [EC11 Rotary Encoder + Knob](https://www.aliexpress.com/item/1005007540128131.html) | 1 | AliExpress | $1.87 | $1.87 |
+| [iTLY Transparent Keycaps (13pcs)](https://www.aliexpress.com/item/1005013193156436.html) | 1 | AliExpress | $0.16 | $2.12 |
+| [0.85 inch THT LCD 128x128 Screen](https://www.aliexpress.com/item/1005006865506658.html) | 1 | AliExpress | $3.21 | $3.21 |
+| [49E Hall Effect Sensor (10pcs)](https://www.aliexpress.com/item/1005007548055619.html) | 1 | AliExpress | $0.22 | $2.19 |
+| [Ugreen USB A-C Cable 50cm](https://www.aliexpress.com/item/1005006167565080.html) | 1 | AliExpress | $3.39 | $3.39 |
+| [Sk6812 MINI E Reverse Mount LEDs](https://www.aliexpress.com/item/1005005186515165.html) | 1 | AliExpress | $4.29 | $4.29 |
 | [JLCPCB](https://jlcpcb.com/) | 1 | JLCPCB | $2.50 | $2.50 |
-| **Subtotal** | | | | **$37.14** |
-| **Shipping** | | | | **$5.50** |
-| **Tax** | | | | **$4.34** |
-| **Total** | | | | **$46.98** |
+| **Subtotal** | | | | **$40.47** |
+| **Shipping** | | | | **$0.00** |
+| **Tax** | | | | **$4.85** |
+| **Total** | | | | **$47.82** |
 
 ### Paid out of pocket
 
-Searching for cheaper ways to get these dirt cheap parts, but the shipping is KILLING it.
+| Item | Qty | Supplier | Unit Price (USD) | Total Cost (USD) |
+| :--- | :---: | :--- | :---: | :---: |
+
+### Sourced Via Other Means
 
 | Item | Qty | Supplier | Unit Price (USD) | Total Cost (USD) |
 | :--- | :---: | :--- | :---: | :---: |
-| [LCSC Electronics](https://www.lcsc.com/) | 1 | LCSC | $12.95 | $12.95 |
-
+| 0805 100nF Capacitors | 10 | - | - | - |
+| 0805 22uF Capacitor | 1 | - | - | - |
+| 0805 330ohm Resistor | 1 | - | - | - |
 
 
 
