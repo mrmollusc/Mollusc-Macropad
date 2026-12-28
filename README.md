@@ -8,10 +8,11 @@ The device (will) also feature a 3d printed enclosure and acrylic panels for aes
 
 ## Schematic and PCB
 
-Soldermask art is currently still in progress. GND pours are hidden for visibility.
+Schematic is slightly outdated, missing 1 bulk capacitor for the LEDs that is not strictly necessary, but helps with full brightness
 
 <img width="1461" height="571" alt="image" src="https://github.com/user-attachments/assets/8a717517-6a75-4325-b710-9e9d202e09f0" />
-<img width="1150" height="523" alt="image" src="https://github.com/user-attachments/assets/e2bf43cb-80b2-49af-84a4-5e2a135ebf17" />
+<img width="1150" height="517" alt="image" src="https://github.com/user-attachments/assets/7865e3d6-b0c0-4cb5-b887-f843fbe69b5e" />
+
 
 ## Components
 
@@ -35,17 +36,17 @@ All components are from AliExpress unless explicity stated
 
 **PCB:** JLCPCB PCBA Assembly Service (Include resistors, capacitors, SK6812 MINI-E LEDs)
 
-**Acrylic:** Transparent Sheets | TBD
+**Acrylic:** Transparent Sheets | TBC
 
 **Casing:** 3D Printed Material | Free from friends
 
 ## Hardware
 
-25/12 - TBC
+28/12 - TBC
 
 ## Firmware
 
-25/12 - Arduino, TBC
+28/12 - Arduino, TBC
 
 ## BOM
 
