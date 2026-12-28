@@ -1,14 +1,14 @@
-Item,Qty,Supplier,Total Cost(AUD),link
-XIAO Seeed Studio ESP32 S Plus,1,AliExpress,$13.65,https://www.aliexpress.com/item/1005008329745247.html
-KTT Kang White V3 Mechanical Keys (10pcs),1,AliExpress,$8.19,https://www.aliexpress.com/item/1005008329745247.html
-Kali White Horse Magnetic Keys (10pcs),1,AliExpress,$14.85,https://www.aliexpress.com/item/1005012449051130.html
-EC11 Rotary Encoder + Knob,1,AliExpress,$2.94,https://www.aliexpress.com/item/1005007540128131.html
-iTLY Transparent Keycaps (13pcs),1,AliExpress,$3.38,https://www.aliexpress.com/item/1005013193156436.html
-0.85 inch THT LCD 128x128 Screen,1,AliExpress,$5.19,https://www.aliexpress.com/item/1005006865506658.html
-49E Hall Effect Sensor (10pcs),1,AliExpress,$3.52,https://www.aliexpress.com/item/1005007548055619.html
-Ugreen USB A-C Cable 50cm1,1,AliExpress,$1.49,https://www.aliexpress.com/item/1005006167565080.html
-Subtotal,,,$53.21,
-Shipping,,,$8.44,
-Tax,,,$6.67,
-Total,,,$68.32,
-Total (USD),,,$44.50,
+Item,Qty,Supplier,Unit Price (AUD),Total Cost(AUD),link
+XIAO Seeed Studio ESP32 S Plus,1,AliExpress,$13.65,$13.65,https://www.aliexpress.com/item/1005008329745247.html
+KTT Kang White V3 Mechanical Keys (10pcs),1,AliExpress,$0.82,$8.19,https://www.aliexpress.com/item/1005008329745247.html
+Kali White Horse Magnetic Keys (10pcs),1,AliExpress,$1.49,$14.85,https://www.aliexpress.com/item/1005012449051130.html
+EC11 Rotary Encoder + Knob,1,AliExpress,$2.94,$2.94,https://www.aliexpress.com/item/1005007540128131.html
+iTLY Transparent Keycaps (13pcs),1,AliExpress,$0.26,$3.38,https://www.aliexpress.com/item/1005013193156436.html
+0.85 inch THT LCD 128x128 Screen,1,AliExpress,$5.19,$5.19,https://www.aliexpress.com/item/1005006865506658.html
+49E Hall Effect Sensor (10pcs),1,AliExpress,$0.35,$3.52,https://www.aliexpress.com/item/1005007548055619.html
+Ugreen USB A-C Cable 50cm1,1,AliExpress,$1.49,$1.49,https://www.aliexpress.com/item/1005006167565080.html
+Subtotal,,,,$53.21,
+Shipping,,,,$8.44,
+Tax,,,,$6.67,
+Total,,,,$68.32,
+Total (USD),,,,$44.50,
