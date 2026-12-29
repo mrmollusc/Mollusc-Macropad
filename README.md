@@ -56,8 +56,6 @@ All components are from AliExpress unless explicity stated | Price (USD)
 
 ### Grant Covered
 
-## Bill of Materials (BOM)
-
 | Item | Qty | Supplier | Unit Price (USD) | Total Cost (USD) |
 | :--- | :---: | :--- | :---: | :---: |
 | [XIAO Seeed Studio ESP32 S Plus](https://www.aliexpress.com/item/1005011863111713.html) | 1 | AliExpress | $8.97 | $8.97 |
