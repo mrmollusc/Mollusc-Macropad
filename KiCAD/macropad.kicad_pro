@@ -530,7 +530,7 @@
       "netlist": "",
       "plot": "C:/Users/Roy/Desktop/gerbers/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../GitHub/Mollusc-Macropad/Production Files/macropad.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""

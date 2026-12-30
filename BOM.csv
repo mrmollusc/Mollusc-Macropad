@@ -1,15 +1,16 @@
 Item,Qty,Supplier,Unit Price (USD),Total Cost (USD),Link
-XIAO Seeed Studio ESP32 S Plus,1,AliExpress,$8.97,$8.97,https://www.aliexpress.com/item/1005011863111713.html
-KTT Kang White V3 Mechanical Keys (10pcs),1,AliExpress,$0.51,$5.12,https://www.aliexpress.com/item/1005006355385384.html
-Kali White Horse Magnetic Keys (10pcs),1,AliExpress,$0.93,$9.31,https://www.aliexpress.com/item/1005012449051130.html
+XIAO Seeed Studio ESP32 S Plus,1,AliExpress,$9.01,$9.01,https://www.aliexpress.com/item/1005011863111713.html
+KTT Kang White V3 Mechanical Keys (10pcs),1,AliExpress,$0.51,$5.13,https://www.aliexpress.com/item/1005006355385384.html
+Kalih White Horse Magnetic Keys (10pcs),1,AliExpress,$0.93,$9.34,https://www.aliexpress.com/item/1005012449051130.html
 EC11 Rotary Encoder + Knob,1,AliExpress,$1.87,$1.87,https://www.aliexpress.com/item/1005007540128131.html
-iTLY Transparent Keycaps (13pcs),1,AliExpress,$0.16,$2.12,https://www.aliexpress.com/item/1005013193156436.html
+iTLY Transparent Keycaps (13pcs),1,AliExpress,$0.16,$2.13,https://www.aliexpress.com/item/1005013193156436.html
 0.85 inch THT LCD 128x128 Screen,1,AliExpress,$3.21,$3.21,https://www.aliexpress.com/item/1005006865506658.html
 49E Hall Effect Sensor (10pcs),1,AliExpress,$0.22,$2.19,https://www.aliexpress.com/item/1005007548055619.html
 Ugreen USB A-C Cable 50cm,1,AliExpress,$3.39,$3.39,https://www.aliexpress.com/item/1005006167565080.html
-Sk6812 MINI E Reverse Mount LEDs,1,AliExpress,$4.29,$4.29,https://www.aliexpress.com/item/1005005186515165.html
-JLCPCB,1,JLCPCB,$2.50,$2.50,https://jlcpcb.com/
-Subtotal,,,,$40.47,
+Sk6812 MINI E Reverse Mount LEDs (100pcs),1,AliExpress,$0.04,$4.29,https://www.aliexpress.com/item/1005005186515165.html 
+Kalih Hotswap PCB Socket (10pcs),1,AliExpress,$1.30,$1.30,https://www.aliexpress.com/item/1005009187521124.html
+2 in 1 Keyboard Keycaps Switch Puller,1,AliExpress,$2.61,$2.61,https://www.aliexpress.com/item/1005010439321575.html
+Subtotal,,,,$44.47,
 Shipping,,,,$0.00,
-Tax,,,,$4.85,
-Total,,,,$47.82,
+Tax,,,,$5.27,
+Total,,,,$49.74,
